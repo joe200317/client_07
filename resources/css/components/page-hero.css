@@ -1,0 +1,102 @@
+/* Shared architectural left-aligned hero for inner pages */
+.page-hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 92% 12%, rgba(251, 146, 60, .12), transparent 40%),
+        linear-gradient(180deg, #FFFFFF 0%, #FFF9F2 100%);
+    border-bottom: 1px solid #FED7AA;
+}
+
+.page-hero__inner {
+    position: relative;
+    padding: clamp(28px, 4vw, 44px) 0 clamp(26px, 3.5vw, 40px);
+    max-width: min(88%, 920px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-hero__crumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 18px;
+    color: #78716C;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.page-hero__crumb a {
+    color: #57534E;
+    transition: color .2s ease;
+}
+
+.page-hero__crumb a:hover {
+    color: #EA580C;
+}
+
+.page-hero__accent {
+    width: 42px;
+    height: 3px;
+    margin-bottom: 16px;
+    border-radius: 999px;
+    background: linear-gradient(100deg, #E85D04, #F48C06);
+}
+
+.page-hero__eyebrow {
+    margin: 0 0 12px;
+    color: #C2410C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.page-hero__title {
+    margin: 0;
+    max-width: 20ch;
+    color: #1C1917;
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -.8px;
+    text-wrap: balance;
+}
+
+.page-hero__title span {
+    display: inline;
+    background: linear-gradient(100deg, #E85D04 0%, #F48C06 52%, #EA580C 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.page-hero__desc {
+    max-width: 54ch;
+    margin: 14px 0 0;
+    color: #57534E;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.page-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+    .page-hero__inner {
+        max-width: 90%;
+        padding-top: 28px;
+        padding-bottom: 26px;
+    }
+
+    .page-hero__title {
+        max-width: none;
+        font-size: 32px;
+    }
+}
