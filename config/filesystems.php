@@ -49,13 +49,15 @@ return [
 
         's3' => [
             'driver' => 's3',
+            // Only these four env values are required for uploads.
             'key' => env('AWS_ACCESS_KEY_ID'),
             'secret' => env('AWS_SECRET_ACCESS_KEY'),
             'region' => env('AWS_DEFAULT_REGION', env('AWS_REGION', 'us-east-1')),
-            'bucket' => env('AWS_BUCKET', env('AWS_S3_BUCKET_NAME')),
+            'bucket' => env('AWS_BUCKET'),
+            // Public object URLs are built from bucket + region (no AWS_URL needed).
             'url' => null,
-            'endpoint' => env('AWS_ENDPOINT'),
-            'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
+            'endpoint' => null,
+            'use_path_style_endpoint' => false,
             // Bucket uses Object Ownership = BucketOwnerEnforced (ACLs disabled).
             // Public access must come from a bucket policy, not object ACLs.
             'visibility' => 'private',

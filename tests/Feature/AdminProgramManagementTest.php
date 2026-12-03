@@ -51,7 +51,7 @@ class AdminProgramManagementTest extends TestCase
             ->assertOk()
             ->assertSee('Focus Foundations')
             ->assertSee('A practical program for everyday focus.')
-            ->assertSee('Upcoming programs');
+            ->assertSee('Enquire About Sessions');
     }
 
     public function test_admin_can_remove_program_thumbnail(): void
@@ -102,7 +102,7 @@ class AdminProgramManagementTest extends TestCase
         $this->get(route('programs'))
             ->assertOk()
             ->assertDontSee('Private Draft Program')
-            ->assertSee('Upcoming programs');
+            ->assertSee('Enquire About Sessions');
     }
 
     public function test_guest_cannot_access_admin_programs(): void

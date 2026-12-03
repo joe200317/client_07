@@ -25,7 +25,7 @@ class MigrateMediaToS3Command extends Command
         $dryRun = (bool) $this->option('dry-run');
 
         if (! filled(config('filesystems.disks.s3.bucket'))) {
-            $this->error('S3 bucket is not configured. Set AWS_BUCKET or AWS_S3_BUCKET_NAME in .env.');
+            $this->error('S3 bucket is not configured. Set AWS_BUCKET in .env.');
 
             return self::FAILURE;
         }

@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'Mind Training | Clarity, Focus & Corporate Mind Wellness')</title>
+    <title>@yield('title', 'Mrs. Anita Anand Dhumal | Discover Your Unique Power')</title>
 
-    <meta name="description" content="@yield('meta_description', 'Mind Training for clarity, focus, energy and excellence — practical programs for individuals and corporates.')">
-    <meta name="keywords" content="@yield('meta_keywords', 'mind training, corporate mind wellness, focus training, clarity, productivity, leadership growth, personal excellence')">
+    <meta name="description" content="@yield('meta_description', 'Build confidence, understand your mind and turn your dreams into action with practical lessons from Mrs. Anita Anand Dhumal.')">
+    <meta name="keywords" content="@yield('meta_keywords', 'Anita Anand Dhumal, mind trainer, confidence, habits, goals, personal growth, Pabal Maharashtra')">
 
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#EA580C">
@@ -18,29 +18,28 @@
     <link rel="canonical" href="@yield('canonical', url()->current())">
 
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Mind Training">
-    <meta property="og:title" content="@yield('title', 'Mind Training | Corporate Mind Wellness')">
-    <meta property="og:description" content="@yield('meta_description', 'Mind Training for clarity, focus, energy and excellence — practical programs for individuals and corporates.')">
+    <meta property="og:site_name" content="Mrs. Anita Anand Dhumal">
+    <meta property="og:title" content="@yield('title', 'Mrs. Anita Anand Dhumal | Discover Your Unique Power')">
+    <meta property="og:description" content="@yield('meta_description', 'Build confidence, understand your mind and turn your dreams into action with practical lessons from Mrs. Anita Anand Dhumal.')">
     <meta property="og:url" content="@yield('canonical', url()->current())">
     <meta property="og:image" content="@yield('og_image', asset('images/mindfulness-hero.png'))">
-    <meta property="og:image:alt" content="@yield('og_image_alt', 'Mind Training — corporate mind wellness and personal excellence')">
+    <meta property="og:image:alt" content="@yield('og_image_alt', 'Mrs. Anita Anand Dhumal — author, businesswoman and Certified Professional Mind Trainer')">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="@yield('title', 'Mind Training | Corporate Mind Wellness')">
-    <meta name="twitter:description" content="@yield('meta_description', 'Mind Training for clarity, focus, energy and excellence — practical programs for individuals and corporates.')">
+    <meta name="twitter:title" content="@yield('title', 'Mrs. Anita Anand Dhumal | Discover Your Unique Power')">
+    <meta name="twitter:description" content="@yield('meta_description', 'Build confidence, understand your mind and turn your dreams into action with practical lessons from Mrs. Anita Anand Dhumal.')">
     <meta name="twitter:image" content="@yield('og_image', asset('images/mindfulness-hero.png'))">
 
     <script type="application/ld+json">
         {
             "@@context": "https://schema.org",
-            "@type": "ProfessionalService",
-            "name": "Mind Training",
-            "description": "Corporate mind wellness and personal excellence programs for clarity, focus, energy and leadership growth.",
+            "@type": "Person",
+            "name": "Mrs. Anita Anand Dhumal",
+            "description": "Author, businesswoman and Certified Professional Mind Trainer helping people build confidence, better habits and clearer goals.",
             "url": "{{ url('/') }}",
             "image": "{{ asset('images/mindfulness-hero.png') }}",
-            "telephone": "+91-98765-43210",
             "address": {
                 "@type": "PostalAddress",
-                "addressLocality": "Pune",
+                "addressLocality": "Pabal",
                 "addressRegion": "Maharashtra",
                 "addressCountry": "IN"
             }

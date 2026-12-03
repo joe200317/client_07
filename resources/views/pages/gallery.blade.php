@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Mind Training Gallery | Sessions, Workshops & Moments')
+@section('title', 'Gallery | Moments of Learning and Connection | Mrs. Anita Anand Dhumal')
 
-@section('meta_description', 'Explore moments from Mind Training sessions, workshops and shared learning experiences for individuals and teams.')
+@section('meta_description', 'Explore photographs from Anita\'s sessions, events and personal journey.')
 
-@section('meta_keywords', 'mind training gallery, corporate wellness sessions, workshops, learning moments')
+@section('meta_keywords', 'gallery, Anita Anand Dhumal, sessions, events, personal journey')
 
 @push('styles')
     @vite('resources/css/pages/gallery.css')
@@ -43,28 +43,28 @@
                             <span class="gallery-hero__badge">Gallery</span>
                             <div class="gallery-hero__chips" role="list">
                                 <span role="listitem">Sessions</span>
-                                <span role="listitem">Workshops</span>
-                                <span role="listitem">Practice</span>
+                                <span role="listitem">Events</span>
+                                <span role="listitem">Journey</span>
                             </div>
                         </div>
 
                         <h1 id="gallery-hero-title">
-                            Moments from
-                            <span class="text-warm-gradient">sessions, workshops and practice.</span>
+                            Moments of Learning and
+                            <span class="text-warm-gradient">Connection</span>
                         </h1>
                         <p class="gallery-hero__lead">
-                            A visual look at Mind Training experiences for individuals and corporate teams.
+                            Explore photographs from Anita's sessions, events and personal journey.
                         </p>
 
                         <div class="gallery-hero__actions">
                             <a href="#gallery-collection" class="btn btn-primary">Browse moments <span aria-hidden="true">↓</span></a>
-                            <a href="{{ route('programs') }}" class="btn btn-outline">View programs</a>
+                            <a href="{{ route('programs') }}" class="btn btn-outline">Explore Programs</a>
                         </div>
 
                         <ul class="gallery-hero__proof" aria-label="What you’ll see">
-                            <li><strong>Sessions</strong><span>Focused practice rooms</span></li>
-                            <li><strong>Workshops</strong><span>Team learning days</span></li>
-                            <li><strong>Practice</strong><span>Everyday training cues</span></li>
+                            <li><strong>Sessions</strong><span>Learning together</span></li>
+                            <li><strong>Events</strong><span>Shared moments</span></li>
+                            <li><strong>Journey</strong><span>Personal growth</span></li>
                         </ul>
                     </div>
 
@@ -82,17 +82,17 @@
                 <header class="gallery-section-head reveal">
                     <div>
                         <p class="section-kicker">Photo collection</p>
-                        <h2>Learning, growth and <span class="text-warm-gradient">shared practice</span></h2>
+                        <h2>Sessions, events and a personal <span class="text-warm-gradient">journey</span></h2>
                     </div>
-                    <p>Browse moments from sessions and workshops — more will land here as they are shared.</p>
+                    <p>Add approved photographs with short captions. More moments will appear here as they are shared.</p>
                 </header>
 
                 @if ($photos->isEmpty())
                     <div class="gallery-empty reveal">
                         <span aria-hidden="true">✦</span>
                         <p class="section-kicker">A growing collection</p>
-                        <h2>Gallery photos are coming soon.</h2>
-                        <p>New moments will appear here as workshops and programs are shared.</p>
+                        <h2>Gallery photographs will appear here soon.</h2>
+                        <p>Add approved photographs with short captions from sessions, events and Anita's journey.</p>
                     </div>
                 @endif
 
@@ -121,8 +121,8 @@
                                 <span>✦</span>
                                 <div class="gallery-frame__caption gallery-frame__caption--static">
                                     <span>Upcoming</span>
-                                    <h2>New gallery moments coming soon</h2>
-                                    <p>More workshop and learning moments will be shared here soon.</p>
+                                    <h2>More photographs coming soon</h2>
+                                    <p>Add approved photographs with short captions.</p>
                                 </div>
                             </div>
                         </article>
@@ -133,11 +133,12 @@
     </main>
 
     <x-layout.mind-training-cta
-        eyebrow="See what growth can look like"
-        title="Make room for a more intentional way to learn."
-        description="From focus to memory, mind training can meet you in the moments that matter."
-        button-text="Explore programs"
-        :button-url="route('programs')"
+        eyebrow="Take the First Step"
+        title="Connect after a moment of inspiration."
+        description="Have a question about sessions, the book or an event? Get in touch to discuss what you are looking for."
+        button-text="Send Your Enquiry"
+        :button-url="route('contact')"
+        :highlights="['Sessions', 'Book', 'Events', 'Growth']"
     />
 
     <x-layout.footer />

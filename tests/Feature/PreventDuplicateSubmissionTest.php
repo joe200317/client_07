@@ -25,8 +25,8 @@ class PreventDuplicateSubmissionTest extends TestCase
             'name' => 'Riya Shah',
             'email' => 'riya@example.com',
             'phone' => '9876543210',
-            'interest' => 'Focus and attention',
-            'message' => 'I would like to learn more about focus training.',
+            'interest' => 'Sessions',
+            'message' => 'I would like to learn more about available sessions.',
         ];
 
         $this->post(route('contact.store'), $payload)->assertRedirect(route('contact'));

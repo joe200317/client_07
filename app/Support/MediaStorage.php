@@ -104,14 +104,13 @@ class MediaStorage
     {
         $path = ltrim(str_replace('\\', '/', $path), '/');
 
-        $diskUrl = $this->filesystem()->url($path);
-
-        if (Str::startsWith($diskUrl, ['http://', 'https://'])) {
-            return $diskUrl;
-        }
-
         $bucket = (string) config('filesystems.disks.s3.bucket');
         $region = (string) config('filesystems.disks.s3.region', 'us-east-1');
+
+        if ($bucket === '') {
+            throw new RuntimeException('S3 bucket is not configured. Set AWS_BUCKET in .env.');
+        }
+
         $encoded = implode('/', array_map('rawurlencode', explode('/', $path)));
 
         return "https://{$bucket}.s3.{$region}.amazonaws.com/{$encoded}";

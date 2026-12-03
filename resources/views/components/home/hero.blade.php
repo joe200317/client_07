@@ -11,68 +11,69 @@
     <div class="section-container hero-studio__shell">
         <div class="hero-studio__grid">
             <div class="hero-studio__copy">
-                <span class="hero-studio__badge float-slow">Corporate Mind Wellness</span>
+                <span class="hero-studio__badge float-slow">Mrs. Anita Anand Dhumal</span>
 
                 <h1 id="hero-title">
-                    Train your mind for
-                    <span class="text-warm-gradient">clarity</span> &amp; <span class="text-warm-gradient">focus.</span>
+                    Discover Your
+                    <span class="text-warm-gradient">Unique Power</span>
                 </h1>
 
                 <p class="hero-studio__lead">
-                    Practical frameworks for individuals and teams who want sharper attention,
-                    steadier energy, and everyday cognitive performance.
+                    Build confidence, understand your mind and turn your dreams into action.
+                    Mrs. Anita Anand Dhumal shares practical lessons to help you develop better habits,
+                    make clear choices and move towards a more independent life.
                 </p>
 
-                <div class="hero-studio__audience" role="list" aria-label="Who it’s for">
-                    <span role="listitem">Individuals</span>
-                    <span role="listitem">Teams</span>
-                    <span role="listitem">Leaders</span>
+                <div class="hero-studio__audience" role="list" aria-label="Focus of the work">
+                    <span role="listitem">Confidence</span>
+                    <span role="listitem">Better habits</span>
+                    <span role="listitem">Clear choices</span>
                 </div>
 
                 <div class="hero-studio__actions">
-                    <a href="{{ route('contact') }}" class="btn btn-primary" data-open-session-modal>
-                        Book a Session <span aria-hidden="true">↗</span>
+                    <a href="{{ route('programs') }}" class="btn btn-primary">
+                        Explore Programs <span aria-hidden="true">↗</span>
                     </a>
-                    <a href="{{ route('programs') }}" class="btn btn-outline">
-                        Explore Programs
+                    <a href="{{ route('contact') }}" class="btn btn-outline" data-open-session-modal>
+                        Book a Session
                     </a>
                 </div>
 
-                <ul class="hero-studio__trust" aria-label="Formats">
+                <ul class="hero-studio__trust" aria-label="About Mrs. Anita">
                     <li>
-                        <strong>1:1</strong>
-                        <span>Personal coaching</span>
+                        <strong>Author</strong>
+                        <span>Practical life lessons</span>
                     </li>
                     <li>
-                        <strong>Cohorts</strong>
-                        <span>Team workshops</span>
+                        <strong>Businesswoman</strong>
+                        <span>Healthcare products</span>
                     </li>
                     <li>
-                        <strong>Daily</strong>
-                        <span>Practice loops</span>
+                        <strong>Mind Trainer</strong>
+                        <span>Certified professional</span>
                     </li>
                 </ul>
 
-                <div class="hero-studio__highlights" aria-label="Focus highlights">
+                <div class="hero-studio__highlights" aria-label="What you can build">
                     <article>
                         <span class="hero-studio__hi-icon" aria-hidden="true">◎</span>
                         <div>
-                            <strong>Clarity</strong>
-                            <small>Clearer decisions under pressure</small>
+                            <strong>Confidence</strong>
+                            <small>Understand your strengths</small>
                         </div>
                     </article>
                     <article>
                         <span class="hero-studio__hi-icon" aria-hidden="true">✦</span>
                         <div>
-                            <strong>Focus</strong>
-                            <small>Attention you can return to</small>
+                            <strong>Habits</strong>
+                            <small>Simple steps that stick</small>
                         </div>
                     </article>
                     <article>
                         <span class="hero-studio__hi-icon" aria-hidden="true">△</span>
                         <div>
-                            <strong>Growth</strong>
-                            <small>Corporate &amp; 1-on-1 paths</small>
+                            <strong>Action</strong>
+                            <small>Turn dreams into movement</small>
                         </div>
                     </article>
                 </div>
@@ -80,8 +81,8 @@
                 <aside class="hero-studio__session">
                     <span class="hero-studio__session-dot" aria-hidden="true"></span>
                     <div>
-                        <strong>Next session highlight</strong>
-                        <p>12-minute focus sprint · practical, desk-friendly, repeatable.</p>
+                        <strong>Ready to begin?</strong>
+                        <p>Explore programs or book a session to discuss your goals.</p>
                     </div>
                     <a href="{{ route('contact') }}" data-open-session-modal>Book <span aria-hidden="true">→</span></a>
                 </aside>
@@ -89,12 +90,12 @@
 
             <div class="hero-studio__panel" data-hero-slider>
                 <div class="hero-studio__panel-top">
-                    <span class="hero-studio__live"><i></i> Live practice track</span>
-                    <div class="hero-studio__dots" role="tablist" aria-label="Skill slides">
-                        <button type="button" class="is-active" data-hero-dot="0" aria-label="Focus slide" aria-selected="true"></button>
-                        <button type="button" data-hero-dot="1" aria-label="Clarity slide" aria-selected="false"></button>
-                        <button type="button" data-hero-dot="2" aria-label="Energy slide" aria-selected="false"></button>
-                        <button type="button" data-hero-dot="3" aria-label="Excellence slide" aria-selected="false"></button>
+                    <span class="hero-studio__live"><i></i> Personal growth path</span>
+                    <div class="hero-studio__dots" role="tablist" aria-label="Growth slides">
+                        <button type="button" class="is-active" data-hero-dot="0" aria-label="Confidence slide" aria-selected="true"></button>
+                        <button type="button" data-hero-dot="1" aria-label="Habits slide" aria-selected="false"></button>
+                        <button type="button" data-hero-dot="2" aria-label="Goals slide" aria-selected="false"></button>
+                        <button type="button" data-hero-dot="3" aria-label="Balance slide" aria-selected="false"></button>
                     </div>
                 </div>
 
@@ -103,20 +104,20 @@
                         <div class="hero-studio__media hero-studio__media--face">
                             <img
                                 src="{{ asset('images/mindfulness-hero.png') }}"
-                                alt="Professional practising calm focus in warm light"
+                                alt="Quiet moment of personal reflection"
                                 width="640"
                                 height="400"
                                 loading="eager"
                             >
                         </div>
                         <div class="hero-studio__slide-body">
-                            <span class="hero-studio__slide-kicker">01 · Focus</span>
-                            <h2>Return attention in one clean loop</h2>
-                            <p>Notice the drift, name the target, begin again — a 12-minute sprint you can reuse in any meeting.</p>
+                            <span class="hero-studio__slide-kicker">01 · Confidence</span>
+                            <h2>Build self-belief and self-respect</h2>
+                            <p>Learn to recognise your strengths and take practical steps with greater independence.</p>
                             <div class="hero-studio__slide-meta">
-                                <span>12 min</span>
-                                <span>Daily</span>
-                                <span>Desk-friendly</span>
+                                <span>Self-belief</span>
+                                <span>Clarity</span>
+                                <span>Growth</span>
                             </div>
                         </div>
                     </article>
@@ -125,20 +126,20 @@
                         <div class="hero-studio__media hero-studio__media--portrait">
                             <img
                                 src="{{ asset('images/blogs-growth-reflection.webp') }}"
-                                alt="Quiet reflection for clearer decisions"
+                                alt="Building better everyday habits"
                                 width="640"
                                 height="400"
                                 loading="lazy"
                             >
                         </div>
                         <div class="hero-studio__slide-body">
-                            <span class="hero-studio__slide-kicker">02 · Clarity</span>
-                            <h2>Make decisions with less mental noise</h2>
-                            <p>Sort signal from clutter with short clarity checks before high-stakes conversations.</p>
+                            <span class="hero-studio__slide-kicker">02 · Habits</span>
+                            <h2>Develop better habits that support you</h2>
+                            <p>Simple, useful routines that help you handle fear, make thoughtful decisions and stay consistent.</p>
                             <div class="hero-studio__slide-meta">
-                                <span>8 min</span>
-                                <span>Leaders</span>
-                                <span>Teams</span>
+                                <span>Daily</span>
+                                <span>Practical</span>
+                                <span>Steady</span>
                             </div>
                         </div>
                     </article>
@@ -147,20 +148,20 @@
                         <div class="hero-studio__media hero-studio__media--pair">
                             <img
                                 src="{{ asset('images/blogs-memory-conversation.png') }}"
-                                alt="Team conversation that restores shared energy"
+                                alt="Setting clear goals and taking action"
                                 width="640"
                                 height="400"
                                 loading="lazy"
                             >
                         </div>
                         <div class="hero-studio__slide-body">
-                            <span class="hero-studio__slide-kicker">03 · Energy</span>
-                            <h2>Protect stamina across the workday</h2>
-                            <p>Micro-recovery cues that keep cognitive energy steady without a full schedule reset.</p>
+                            <span class="hero-studio__slide-kicker">03 · Goals</span>
+                            <h2>Set goals and take your first step</h2>
+                            <p>Turn dreams into action with clear choices, even when fear tries to slow you down.</p>
                             <div class="hero-studio__slide-meta">
-                                <span>5 min</span>
-                                <span>Recovery</span>
-                                <span>Repeatable</span>
+                                <span>Action</span>
+                                <span>Direction</span>
+                                <span>Courage</span>
                             </div>
                         </div>
                     </article>
@@ -169,35 +170,35 @@
                         <div class="hero-studio__media hero-studio__media--excellence">
                             <img
                                 src="{{ asset('images/meditate-hero.avif') }}"
-                                alt="Calm practice building personal excellence"
+                                alt="Balancing personal needs and family life"
                                 width="640"
                                 height="400"
                                 loading="lazy"
                             >
                         </div>
                         <div class="hero-studio__slide-body">
-                            <span class="hero-studio__slide-kicker">04 · Excellence</span>
-                            <h2>Turn practice into personal standard</h2>
-                            <p>Small, durable habits that compound into clearer performance at work and in life.</p>
+                            <span class="hero-studio__slide-kicker">04 · Balance</span>
+                            <h2>Balance personal needs and family duties</h2>
+                            <p>Make space for your dreams, daily happiness and care for others — growing together.</p>
                             <div class="hero-studio__slide-meta">
-                                <span>Habits</span>
-                                <span>Growth</span>
-                                <span>Corporate</span>
+                                <span>Family</span>
+                                <span>Self-care</span>
+                                <span>Harmony</span>
                             </div>
                         </div>
                     </article>
                 </div>
 
                 <div class="hero-studio__controls">
-                    <button type="button" class="hero-studio__nav" data-hero-prev aria-label="Previous skill">‹</button>
-                    <button type="button" class="hero-studio__nav" data-hero-next aria-label="Next skill">›</button>
+                    <button type="button" class="hero-studio__nav" data-hero-prev aria-label="Previous slide">‹</button>
+                    <button type="button" class="hero-studio__nav" data-hero-next aria-label="Next slide">›</button>
                     <a href="{{ route('programs') }}" class="hero-studio__panel-link">See programs <span aria-hidden="true">→</span></a>
                 </div>
 
                 <ol class="hero-studio__steps">
-                    <li><strong>Notice</strong><span>Map the pattern</span></li>
-                    <li><strong>Practise</strong><span>Run the drill</span></li>
-                    <li><strong>Perform</strong><span>Keep the habit</span></li>
+                    <li><strong>Learn</strong><span>Understand yourself</span></li>
+                    <li><strong>Practise</strong><span>Build better habits</span></li>
+                    <li><strong>Grow</strong><span>Take clear action</span></li>
                 </ol>
             </div>
         </div>

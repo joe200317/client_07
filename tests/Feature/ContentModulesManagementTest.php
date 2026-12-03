@@ -62,7 +62,7 @@ class ContentModulesManagementTest extends TestCase
             ->assertOk()
             ->assertSee('One minute of attention')
             ->assertSee('A short practice for clearer days.')
-            ->assertSee('More blogs coming soon');
+            ->assertSee('How to Stop Putting Your Needs Last');
     }
 
     public function test_visible_gallery_photo_appears_on_public_page(): void
@@ -78,7 +78,7 @@ class ContentModulesManagementTest extends TestCase
         $this->get(route('gallery'))
             ->assertOk()
             ->assertSee('Workshop morning')
-            ->assertDontSee('Gallery photos are coming soon.');
+            ->assertDontSee('Gallery photographs will appear here soon.');
     }
 
     public function test_admin_can_open_gallery_create_form(): void
@@ -98,11 +98,11 @@ class ContentModulesManagementTest extends TestCase
 
         $this->get(route('blogs'))
             ->assertOk()
-            ->assertSee('More blogs coming soon');
+            ->assertSee('How to Stop Putting Your Needs Last');
 
         $this->get(route('gallery'))
             ->assertOk()
-            ->assertSee('Gallery photos are coming soon.');
+            ->assertSee('Gallery photographs will appear here soon.');
     }
 
     public function test_hidden_content_stays_off_public_pages(): void

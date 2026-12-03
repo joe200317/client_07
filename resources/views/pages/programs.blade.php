@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Mind Training Programs | Focus, Clarity & Excellence')
+@section('title', 'Programs | Learn. Practise. Grow. | Mrs. Anita Anand Dhumal')
 
-@section('meta_description', 'Explore Mind Training programs for focus, clarity, confident learning and high-impact workdays for individuals and corporates.')
+@section('meta_description', 'Explore personal growth through mind training, self-belief, better habits and clear goals with Mrs. Anita Anand Dhumal.')
 
-@section('meta_keywords', 'mind training programs, focus programs, corporate wellness, clarity training, leadership growth')
+@section('meta_keywords', 'programs, mind training, confidence, habits, goals, Anita Anand Dhumal')
 
 @push('styles')
     @vite('resources/css/pages/programs.css')
@@ -41,55 +41,55 @@
                     <div class="programs-hero__copy">
                         <div class="programs-hero__top">
                             <span class="programs-hero__badge">Programs</span>
-                            <div class="programs-hero__chips" role="list" aria-label="Training themes">
-                                <span role="listitem">Clarity</span>
-                                <span role="listitem">Focus</span>
-                                <span role="listitem">Memory</span>
-                                <span role="listitem">Energy</span>
+                            <div class="programs-hero__chips" role="list" aria-label="Program themes">
+                                <span role="listitem">Mind training</span>
+                                <span role="listitem">Self-belief</span>
+                                <span role="listitem">Habits</span>
+                                <span role="listitem">Goals</span>
                             </div>
                         </div>
 
                         <h1 id="programs-hero-title">
-                            Training formats for
-                            <span class="text-warm-gradient">focus, clarity and excellence.</span>
+                            Learn. Practise.
+                            <span class="text-warm-gradient">Grow.</span>
                         </h1>
                         <p class="programs-hero__lead">
-                            Practical programs for individuals and corporates — start with the skill
-                            that matters most right now, then build a habit that lasts.
+                            Explore personal growth through mind training, self-belief, better habits and clear goals.
+                            Connect with Mrs. Anita to discuss your needs and learn about available sessions.
                         </p>
 
                         <div class="programs-hero__actions">
-                            <a href="#program-options" class="btn btn-primary">Browse skills <span aria-hidden="true">↓</span></a>
-                            <a href="{{ route('contact') }}" class="btn btn-outline" data-open-session-modal>Book a Session</a>
+                            <a href="#program-options" class="btn btn-primary">View Focus Areas <span aria-hidden="true">↓</span></a>
+                            <a href="{{ route('contact') }}" class="btn btn-outline">Enquire About Sessions</a>
                         </div>
 
                         <ul class="programs-hero__formats" aria-label="Program formats">
                             <li>
-                                <strong>1:1</strong>
-                                <span>Personal coaching</span>
+                                <strong>Learn</strong>
+                                <span>Understand yourself</span>
                             </li>
                             <li>
-                                <strong>Group</strong>
-                                <span>Cohort practice</span>
+                                <strong>Practise</strong>
+                                <span>Build better habits</span>
                             </li>
                             <li>
-                                <strong>Teams</strong>
-                                <span>Workplace skills</span>
+                                <strong>Grow</strong>
+                                <span>Take clear action</span>
                             </li>
                         </ul>
 
-                        <div class="programs-hero__promise" aria-label="Program promises">
+                        <div class="programs-hero__promise" aria-label="What sessions support">
                             <article>
-                                <strong>Same-day tools</strong>
-                                <span>Use frameworks the day you learn them</span>
+                                <strong>Confidence</strong>
+                                <span>Build self-respect and belief</span>
                             </article>
                             <article>
-                                <strong>Human guidance</strong>
-                                <span>Clear direction, realistic pace</span>
+                                <strong>Clarity</strong>
+                                <span>Make thoughtful decisions</span>
                             </article>
                             <article>
-                                <strong>Habit-ready</strong>
-                                <span>Small drills that stick at work</span>
+                                <strong>Action</strong>
+                                <span>Move towards your dreams</span>
                             </article>
                         </div>
                     </div>
@@ -111,59 +111,45 @@
                     <span class="programs-float-dot programs-float-dot--a" aria-hidden="true"></span>
                     <span class="programs-float-dot programs-float-dot--b" aria-hidden="true"></span>
                     <div>
-                        <p class="section-kicker">Key training areas</p>
-                        <h2>Practical skills for <span class="text-warm-gradient">stronger learning</span></h2>
+                        <p class="section-kicker">Focus Areas</p>
+                        <h2>Practical areas for <span class="text-warm-gradient">everyday growth</span></h2>
                     </div>
                     <p>
-                        Techniques for attention, memory, confidence and everyday learning —
-                        each one sized for real schedules.
+                        Sessions support understanding, confidence, clear goals and balance between personal needs and family duties.
                     </p>
                 </header>
 
-                <div class="programs-rail reveal" aria-label="Skill themes">
-                    <span>Attention</span>
-                    <span>Memory</span>
-                    <span>Study methods</span>
-                    <span>Habits</span>
+                <div class="programs-rail reveal" aria-label="Focus themes">
+                    <span>Thoughts</span>
                     <span>Confidence</span>
+                    <span>Goals</span>
+                    <span>Balance</span>
                 </div>
 
                 <div class="program-skill-grid">
                     <article class="program-skill-card reveal">
                         <span>01</span>
-                        <h3>Memory improvement</h3>
-                        <p>Build stronger recall and retain information with practical memory methods.</p>
-                        <div class="program-skill-card__tags"><span>Recall</span><span>Retention</span></div>
+                        <h3>Understanding thoughts and overthinking</h3>
+                        <p>Notice mental noise and return to clearer, calmer choices.</p>
+                        <div class="program-skill-card__tags"><span>Awareness</span><span>Clarity</span></div>
                     </article>
                     <article class="program-skill-card reveal">
                         <span>02</span>
-                        <h3>Concentration &amp; focus</h3>
-                        <p>Train attention to stay clear, calm and consistent throughout a task.</p>
-                        <div class="program-skill-card__tags"><span>Attention</span><span>Depth</span></div>
+                        <h3>Building confidence and self-respect</h3>
+                        <p>Recognise your strengths and grow steadier self-belief.</p>
+                        <div class="program-skill-card__tags"><span>Self-belief</span><span>Respect</span></div>
                     </article>
                     <article class="program-skill-card reveal">
                         <span>03</span>
-                        <h3>Learning &amp; study methods</h3>
-                        <p>Organise study routines that make learning more structured and useful.</p>
-                        <div class="program-skill-card__tags"><span>Study</span><span>Structure</span></div>
+                        <h3>Setting goals and taking action</h3>
+                        <p>Turn dreams into practical steps you can begin today.</p>
+                        <div class="program-skill-card__tags"><span>Goals</span><span>Action</span></div>
                     </article>
                     <article class="program-skill-card reveal">
                         <span>04</span>
-                        <h3>Mind development</h3>
-                        <p>Strengthen thinking skills through guided and reflective practice.</p>
-                        <div class="program-skill-card__tags"><span>Reflect</span><span>Thinking</span></div>
-                    </article>
-                    <article class="program-skill-card reveal">
-                        <span>05</span>
-                        <h3>Confidence &amp; growth</h3>
-                        <p>Build self-belief alongside learning ability and everyday progress.</p>
-                        <div class="program-skill-card__tags"><span>Belief</span><span>Progress</span></div>
-                    </article>
-                    <article class="program-skill-card reveal">
-                        <span>06</span>
-                        <h3>Habits &amp; improvement</h3>
-                        <p>Create lasting routines that support steady growth and improvement.</p>
-                        <div class="program-skill-card__tags"><span>Routine</span><span>Consistency</span></div>
+                        <h3>Balancing personal needs and family duties</h3>
+                        <p>Make room for your dreams alongside care for others.</p>
+                        <div class="program-skill-card__tags"><span>Family</span><span>Self-care</span></div>
                     </article>
                 </div>
             </div>
@@ -177,27 +163,27 @@
             <div class="section-container">
                 <header class="programs-section-head programs-section-head--compact reveal">
                     <div>
-                        <p class="section-kicker">Training approach</p>
-                        <h2>From insight to a <span class="text-warm-gradient">lasting habit</span></h2>
+                        <p class="section-kicker">How growth unfolds</p>
+                        <h2>Learn. Practise. <span class="text-warm-gradient">Grow.</span></h2>
                     </div>
-                    <p>Three clear steps that turn a useful idea into something you can repeat at work and study.</p>
+                    <p>A simple path from understanding yourself to taking clear, confident action.</p>
                 </header>
 
                 <div class="program-process-bar reveal">
                     <article>
                         <span>01</span>
                         <strong>Learn</strong>
-                        <p>Practical frameworks you can use the same day.</p>
+                        <p>Understand your mind, strengths and goals.</p>
                     </article>
                     <article>
                         <span>02</span>
-                        <strong>Participate</strong>
-                        <p>Active practice in meetings, study and leadership moments.</p>
+                        <strong>Practise</strong>
+                        <p>Build better habits with practical guidance.</p>
                     </article>
                     <article>
                         <span>03</span>
-                        <strong>Apply</strong>
-                        <p>Useful techniques that settle into everyday life.</p>
+                        <strong>Grow</strong>
+                        <p>Move towards a more independent life.</p>
                     </article>
                 </div>
             </div>
@@ -213,10 +199,10 @@
                 <header class="programs-section-head reveal">
                     <span class="programs-float-dot programs-float-dot--a" aria-hidden="true"></span>
                     <div>
-                        <p class="section-kicker">Available programs</p>
-                        <h2>Choose a place to <span class="text-warm-gradient">begin</span></h2>
+                        <p class="section-kicker">Available sessions</p>
+                        <h2>Connect to discuss your <span class="text-warm-gradient">needs</span></h2>
                     </div>
-                    <p>Explore open Mind Training programs, or get in touch to find a path that fits your goals.</p>
+                    <p>Explore available programs, or enquire about sessions that fit what you are looking for.</p>
                 </header>
 
                 <div class="program-offers-grid">
@@ -234,15 +220,15 @@
                                 <span class="program-offer-index">{{ str_pad((string) ($programs->count() + 1), 2, '0', STR_PAD_LEFT) }}</span>
                             </div>
                             <div class="program-offer-body">
-                                <div class="program-offer-badges"><span>Upcoming</span></div>
-                                <h3>Upcoming programs</h3>
-                                <p>New learning formats and Mind Trainer tracks will be added as they become available.</p>
+                                <div class="program-offer-badges"><span>Enquiry</span></div>
+                                <h3>Enquire About Sessions</h3>
+                                <p>Connect with Mrs. Anita to discuss your needs and learn about available sessions.</p>
                                 <div class="program-offer-meta">
-                                    <span>New formats</span>
-                                    <span>Coming soon</span>
+                                    <span>Personal guidance</span>
+                                    <span>Practical growth</span>
                                 </div>
                                 <div class="program-offer-action">
-                                    <a href="{{ route('contact') }}" class="program-card-cta">Stay in touch <span aria-hidden="true">→</span></a>
+                                    <a href="{{ route('contact') }}" class="program-card-cta">Enquire About Sessions <span aria-hidden="true">→</span></a>
                                 </div>
                             </div>
                         </article>
@@ -252,11 +238,12 @@
         </section>
 
         <x-layout.mind-training-cta
-            eyebrow="Find your focus"
-            title="Choose a program that meets you where you are."
-            description="Tell us what you want to strengthen—focus, memory or learning—and we’ll help you find a practical next step."
-            button-text="Talk about programs"
+            eyebrow="Ready to begin?"
+            title="Enquire about sessions that fit your goals."
+            description="Tell Mrs. Anita what you want to strengthen — confidence, habits, goals or balance — and find a practical next step."
+            button-text="Enquire About Sessions"
             :button-url="route('contact')"
+            :highlights="['Confidence', 'Habits', 'Goals', 'Balance']"
         />
     </main>
 

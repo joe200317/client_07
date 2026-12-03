@@ -19,13 +19,13 @@ class ContactAndBookingIntegrationTest extends TestCase
             'name' => 'Riya Shah',
             'email' => 'riya@example.com',
             'phone' => '9876543210',
-            'interest' => 'Focus and attention',
+            'interest' => 'Sessions',
             'message' => 'I would like to learn more about focus training.',
         ])->assertRedirect(route('contact'));
 
         $this->assertDatabaseHas('contact_messages', [
             'email' => 'riya@example.com',
-            'topic' => 'Focus and attention',
+            'topic' => 'Sessions',
             'is_read' => 0,
         ]);
 
@@ -105,6 +105,6 @@ class ContactAndBookingIntegrationTest extends TestCase
         $this->get(route('programs'))
             ->assertOk()
             ->assertSee('Only Program')
-            ->assertSee('Upcoming programs');
+            ->assertSee('Enquire About Sessions');
     }
 }

@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Mind Training | Clarity, Focus & Corporate Mind Wellness')
+@section('title', 'Mrs. Anita Anand Dhumal | Discover Your Unique Power')
 
-@section('meta_description', 'Mind Training for individuals and corporates — build clarity, focus, energy and personal excellence with practical mind and memory programs.')
+@section('meta_description', 'Build confidence, understand your mind and turn your dreams into action with practical lessons from Mrs. Anita Anand Dhumal — author, businesswoman and Certified Professional Mind Trainer.')
 
-@section('meta_keywords', 'mind training, corporate mind wellness, clarity, focus training, energy, personal excellence, leadership growth')
+@section('meta_keywords', 'Anita Anand Dhumal, mind trainer, confidence, personal growth, habits, goals, Pabal Maharashtra')
 
 @push('styles')
     @vite(['resources/css/pages/home.css', 'resources/css/pages/programs.css'])
@@ -16,34 +16,34 @@
     <main class="home-page">
         <x-home.hero />
 
-        <section class="impact-bar" aria-label="Mind training impact metrics">
+        <section class="impact-bar" aria-label="Focus areas">
             <div class="section-container impact-bar__grid">
                 <article class="impact-bar__item">
                     <span class="impact-bar__icon" aria-hidden="true">◎</span>
                     <div>
-                        <strong>Focus</strong>
-                        <span>Sharper attention in daily work</span>
+                        <strong>Thoughts</strong>
+                        <span>Understand overthinking</span>
                     </div>
                 </article>
                 <article class="impact-bar__item">
                     <span class="impact-bar__icon" aria-hidden="true">◇</span>
                     <div>
-                        <strong>Clarity</strong>
-                        <span>Clearer thinking under pressure</span>
+                        <strong>Confidence</strong>
+                        <span>Build self-respect</span>
                     </div>
                 </article>
                 <article class="impact-bar__item">
                     <span class="impact-bar__icon" aria-hidden="true">✦</span>
                     <div>
-                        <strong>Energy</strong>
-                        <span>Steadier cognitive stamina</span>
+                        <strong>Goals</strong>
+                        <span>Set direction and act</span>
                     </div>
                 </article>
                 <article class="impact-bar__item">
                     <span class="impact-bar__icon" aria-hidden="true">▲</span>
                     <div>
-                        <strong>Excellence</strong>
-                        <span>Personal &amp; corporate growth</span>
+                        <strong>Balance</strong>
+                        <span>Personal needs &amp; family</span>
                     </div>
                 </article>
             </div>
@@ -58,19 +58,19 @@
             <div class="section-container">
                 <header class="home-section-head reveal">
                     <div>
-                        <p class="section-kicker">Featured programs</p>
-                        <h2>Training paths built for <span class="text-warm-gradient">real goals</span></h2>
-                        <p>Choose a format that fits your team, role, or personal practice.</p>
+                        <p class="section-kicker">Programs</p>
+                        <h2>Learn. Practise. <span class="text-warm-gradient">Grow.</span></h2>
+                        <p>Explore personal growth through mind training, self-belief, better habits and clear goals.</p>
                     </div>
                     <a href="{{ route('programs') }}" class="editorial-link">All programs <span aria-hidden="true">→</span></a>
                 </header>
 
-                <div class="home-rail reveal" aria-label="Program highlights">
-                    <span>Live sessions</span>
-                    <span>Corporate cohorts</span>
-                    <span>1:1 coaching</span>
-                    <span>Practical drills</span>
-                    <span>Measurable habits</span>
+                <div class="home-rail reveal" aria-label="Program themes">
+                    <span>Mind training</span>
+                    <span>Self-belief</span>
+                    <span>Better habits</span>
+                    <span>Clear goals</span>
+                    <span>Independent living</span>
                 </div>
 
                 <div class="program-offers-grid home-programs-grid">
@@ -88,11 +88,11 @@
                                 <span class="program-offer-index">{{ str_pad((string) ($programs->count() + 1), 2, '0', STR_PAD_LEFT) }}</span>
                             </div>
                             <div class="program-offer-body">
-                                <div class="program-offer-badges"><span>Upcoming</span></div>
-                                <h3>Upcoming programs</h3>
-                                <p>New learning formats will appear here as they become available.</p>
+                                <div class="program-offer-badges"><span>Sessions</span></div>
+                                <h3>Enquire About Sessions</h3>
+                                <p>Connect with Mrs. Anita to discuss your needs and learn about available sessions.</p>
                                 <div class="program-offer-action">
-                                    <a href="{{ route('programs') }}" class="program-card-cta">View all programs <span aria-hidden="true">→</span></a>
+                                    <a href="{{ route('contact') }}" class="program-card-cta">Enquire About Sessions <span aria-hidden="true">→</span></a>
                                 </div>
                             </div>
                         </article>
@@ -101,7 +101,7 @@
             </div>
         </section>
 
-        <section class="core-pillars section-pad" id="training-approach">
+        <section class="core-pillars section-pad" id="about-anita">
             <div class="home-section-glow home-section-glow--soft" aria-hidden="true">
                 <span class="home-section-glow__mesh"></span>
                 <span class="home-section-glow__orb home-section-glow__orb--b"></span>
@@ -109,59 +109,129 @@
             <x-home.leaf class="home-leaf home-leaf--pillars float-slow-alt" />
             <div class="section-container core-pillars__layout">
                 <aside class="core-pillars__summary reveal">
-                    <p class="section-kicker">How Mind Training works</p>
-                    <h2>Core <span class="text-warm-gradient">cognitive</span> pillars</h2>
-                    <p>Three practical stages that turn intention into everyday skill — notice, practise, then perform.</p>
+                    <p class="section-kicker">About Mrs. Anita</p>
+                    <h2>A Personal Journey. A Purpose to <span class="text-warm-gradient">Help Others.</span></h2>
+                    <p>
+                        Mrs. Anita Anand Dhumal is an author, businesswoman and Certified Professional Mind Trainer
+                        from Pabal, Maharashtra. She continued learning while raising her children and caring for a joint family.
+                    </p>
                     <div class="core-pillars__tags">
-                        <span>Attention</span>
-                        <span>Memory</span>
-                        <span>Habits</span>
+                        <span>Author</span>
+                        <span>Businesswoman</span>
+                        <span>Mind Trainer</span>
                     </div>
 
                     <div class="core-pillars__micro">
-                        <span class="core-pillars__micro-label">Today’s micro-practice</span>
-                        <strong>One clear target</strong>
-                        <p>Pick one meeting or study block. Notice where attention drifts — then return once, without judgment.</p>
+                        <span class="core-pillars__micro-label">Her purpose today</span>
+                        <strong>Recognise your strengths</strong>
+                        <p>Helping people take practical steps towards their dreams — with clarity, confidence and care.</p>
                     </div>
 
-                    <a href="{{ route('about') }}" class="editorial-link">Our approach <span aria-hidden="true">→</span></a>
+                    <a href="{{ route('about') }}" class="editorial-link">Read her story <span aria-hidden="true">→</span></a>
                 </aside>
 
                 <ol class="core-timeline reveal">
                     <li>
                         <span class="core-timeline__num">01</span>
                         <div>
-                            <h3>Notice</h3>
-                            <p>Map how attention, memory and learning show up in your day — then choose one clear target.</p>
+                            <h3>Learning while caring</h3>
+                            <p>She kept learning while raising her children and caring for a joint family.</p>
                             <div class="core-timeline__pills">
-                                <span>Awareness</span>
-                                <span>Baseline</span>
+                                <span>Family</span>
+                                <span>Growth</span>
                             </div>
                         </div>
                     </li>
                     <li>
                         <span class="core-timeline__num">02</span>
                         <div>
-                            <h3>Practise</h3>
-                            <p>Apply short, repeatable frameworks in meetings, study blocks and leadership moments.</p>
+                            <h3>Building a business</h3>
+                            <p>With her family's support, she built a healthcare products business managed for over a decade.</p>
                             <div class="core-timeline__pills">
-                                <span>Drills</span>
-                                <span>Frameworks</span>
+                                <span>Business</span>
+                                <span>Support</span>
                             </div>
                         </div>
                     </li>
                     <li>
                         <span class="core-timeline__num">03</span>
                         <div>
-                            <h3>Perform</h3>
-                            <p>Build durable habits that sustain clarity, energy and excellence across work and life.</p>
+                            <h3>Helping others grow</h3>
+                            <p>Today her work helps people recognise their strengths and take practical steps towards their dreams.</p>
                             <div class="core-timeline__pills">
-                                <span>Habits</span>
-                                <span>Results</span>
+                                <span>Strengths</span>
+                                <span>Action</span>
                             </div>
                         </div>
                     </li>
                 </ol>
+            </div>
+        </section>
+
+        <section class="insights-section section-pad" id="my-book">
+            <div class="home-section-glow home-section-glow--soft" aria-hidden="true">
+                <span class="home-section-glow__mesh"></span>
+                <span class="home-section-glow__orb home-section-glow__orb--d"></span>
+            </div>
+            <x-home.leaf class="home-leaf home-leaf--insights float-slow-alt" />
+            <div class="section-container">
+                <header class="home-section-head reveal">
+                    <div>
+                        <p class="section-kicker">My Book</p>
+                        <h2>Your Unique Power Can <span class="text-warm-gradient">Transform Your Life</span></h2>
+                        <p>Turn Dreams into Action — simple lessons across twenty chapters.</p>
+                    </div>
+                    <a href="{{ route('contact') }}" class="editorial-link">Enquire About the Book <span aria-hidden="true">→</span></a>
+                </header>
+
+                <div class="home-rail reveal" aria-label="Book themes">
+                    <span>Understand yourself</span>
+                    <span>Handle fear</span>
+                    <span>Thoughtful decisions</span>
+                    <span>Useful habits</span>
+                </div>
+
+                <div class="insights-editorial">
+                    <article class="insight-feature reveal">
+                        <div class="insight-feature__top">
+                            <div class="insight-card__badge">Book</div>
+                            <span class="insight-feature__mark" aria-hidden="true">20</span>
+                        </div>
+                        <h3>Turn Dreams into Action</h3>
+                        <p>
+                            Discover simple lessons on understanding yourself, handling fear, making thoughtful decisions
+                            and building useful habits. Across twenty chapters, Mrs. Anita guides you towards a fuller life
+                            where your dreams, daily happiness and care for others can grow together.
+                        </p>
+                        <div class="insight-feature__meta">
+                            <span>20 chapters</span>
+                            <span>Practical lessons</span>
+                        </div>
+                        <ul class="insight-feature__list">
+                            <li>Understand yourself</li>
+                            <li>Handle fear with clarity</li>
+                            <li>Build useful habits</li>
+                        </ul>
+                        <a href="{{ route('contact') }}" class="editorial-link" aria-label="Enquire about the book">Enquire About the Book <span aria-hidden="true">→</span></a>
+                    </article>
+                    <div class="insights-stack">
+                        <article class="insight-card reveal">
+                            <div class="insight-card__badge">Focus</div>
+                            <h3>Understanding thoughts</h3>
+                            <p>Learn to notice overthinking and return to clearer choices.</p>
+                        </article>
+                        <article class="insight-card reveal">
+                            <div class="insight-card__badge">Growth</div>
+                            <h3>Building confidence</h3>
+                            <p>Strengthen self-respect and take steps that feel true to you.</p>
+                        </article>
+                        <article class="insight-card insight-card--tip reveal">
+                            <div class="insight-card__badge">Action</div>
+                            <h3>Give dreams a place</h3>
+                            <p>Make room for your goals alongside daily happiness and care for others.</p>
+                        </article>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -173,49 +243,49 @@
             <x-home.leaf class="home-leaf home-leaf--stories float-slow" />
             <div class="section-container">
                 <header class="home-section-head home-section-head--center reveal">
-                    <p class="section-kicker">Learner stories</p>
-                    <h2>Voices from the <span class="text-warm-gradient">practice floor</span></h2>
-                    <p>Real reflections from learners, professionals and teams — shared with permission.</p>
+                    <p class="section-kicker">Testimonials</p>
+                    <h2>Experiences That <span class="text-warm-gradient">Matter</span></h2>
+                    <p>Read personal experiences shared by people who have learned with Mrs. Anita.</p>
                 </header>
 
                 <div class="home-rail home-rail--center reveal" aria-label="Story themes">
-                    <span>Focus breakthroughs</span>
-                    <span>Team energy</span>
-                    <span>Study confidence</span>
-                    <span>Leadership clarity</span>
+                    <span>Confidence</span>
+                    <span>Habits</span>
+                    <span>Clear choices</span>
+                    <span>Independence</span>
                 </div>
 
                 <div class="stories-preview reveal">
                     <article class="stories-preview__card">
                         <span class="stories-preview__mark" aria-hidden="true">“</span>
-                        <p>A clearer morning start made meetings feel less scattered.</p>
+                        <p>Approved testimonials will appear here before publishing.</p>
                         <div class="stories-preview__meta">
-                            <strong>Focus</strong>
-                            <span>Daily practice</span>
+                            <strong>Coming soon</strong>
+                            <span>Shared with care</span>
                         </div>
                     </article>
                     <article class="stories-preview__card">
                         <span class="stories-preview__mark" aria-hidden="true">“</span>
-                        <p>Short clarity checks helped our team decide with less noise.</p>
+                        <p>Personal experiences from people who have learned with Mrs. Anita.</p>
                         <div class="stories-preview__meta">
-                            <strong>Clarity</strong>
-                            <span>Team workshops</span>
+                            <strong>Real voices</strong>
+                            <span>With permission</span>
                         </div>
                     </article>
                     <article class="stories-preview__card">
                         <span class="stories-preview__mark" aria-hidden="true">“</span>
-                        <p>Small recovery cues kept energy steadier through long workdays.</p>
+                        <p>Stories that show practical steps towards confidence and clearer goals.</p>
                         <div class="stories-preview__meta">
-                            <strong>Energy</strong>
-                            <span>Workplace rhythm</span>
+                            <strong>Growth</strong>
+                            <span>Everyday lessons</span>
                         </div>
                     </article>
                 </div>
 
                 <div class="stories-note reveal">
                     <span aria-hidden="true">✦</span>
-                    <p>Stories stay personal and specific — we share words with permission, never invented.</p>
-                    <a href="{{ route('testimonials') }}" class="editorial-link">Visit learner stories <span aria-hidden="true">→</span></a>
+                    <p>Add approved testimonials here before publishing.</p>
+                    <a href="{{ route('testimonials') }}" class="editorial-link">View testimonials <span aria-hidden="true">→</span></a>
                 </div>
             </div>
 
@@ -223,75 +293,10 @@
                 <div class="home-stories-marquee reveal">
                     <x-testimonials.marquee
                         :testimonials="$homeTestimonials"
-                        label="Learner stories scrolling horizontally"
+                        label="Testimonials scrolling horizontally"
                     />
                 </div>
             @endif
-        </section>
-
-        <section class="insights-section section-pad">
-            <div class="home-section-glow home-section-glow--soft" aria-hidden="true">
-                <span class="home-section-glow__mesh"></span>
-                <span class="home-section-glow__orb home-section-glow__orb--d"></span>
-            </div>
-            <x-home.leaf class="home-leaf home-leaf--insights float-slow-alt" />
-            <div class="section-container">
-                <header class="home-section-head reveal">
-                    <div>
-                        <p class="section-kicker">Latest insights</p>
-                        <h2>Ideas you can use <span class="text-warm-gradient">this week</span></h2>
-                        <p>Short, practical notes on focus, memory and confident learning.</p>
-                    </div>
-                    <a href="{{ route('blogs') }}" class="editorial-link">Visit the blog <span aria-hidden="true">→</span></a>
-                </header>
-
-                <div class="home-rail reveal" aria-label="Insight topics">
-                    <span>Focus</span>
-                    <span>Memory</span>
-                    <span>Learning rhythm</span>
-                    <span>Workplace clarity</span>
-                </div>
-
-                <div class="insights-editorial">
-                    <article class="insight-feature reveal">
-                        <div class="insight-feature__top">
-                            <div class="insight-card__badge">Focus</div>
-                            <span class="insight-feature__mark" aria-hidden="true">01</span>
-                        </div>
-                        <h3>Make space for focused moments</h3>
-                        <p>Small ways to bring your attention back to the task in front of you — without overhauling your whole day.</p>
-                        <div class="insight-feature__meta">
-                            <span>3 min read</span>
-                            <span>Attention skills</span>
-                        </div>
-                        <ul class="insight-feature__list">
-                            <li>One-task start ritual</li>
-                            <li>Gentle return cue</li>
-                            <li>End-of-block reflection</li>
-                        </ul>
-                        <a href="{{ route('blogs') }}" class="editorial-link" aria-label="Read focus and attention insights">Read insight <span aria-hidden="true">→</span></a>
-                    </article>
-                    <div class="insights-stack">
-                        <article class="insight-card reveal">
-                            <div class="insight-card__badge">Memory</div>
-                            <h3>Remember more by making meaning</h3>
-                            <p>Organise ideas so new information is easier to revisit.</p>
-                            <a href="{{ route('blogs') }}" class="editorial-link" aria-label="Read memory and recall insights">Read insight <span aria-hidden="true">→</span></a>
-                        </article>
-                        <article class="insight-card reveal">
-                            <div class="insight-card__badge">Learning</div>
-                            <h3>Build a routine that feels doable</h3>
-                            <p>Start with a simple learning rhythm you can return to.</p>
-                            <a href="{{ route('blogs') }}" class="editorial-link" aria-label="Read learning habits insights">Read insight <span aria-hidden="true">→</span></a>
-                        </article>
-                        <article class="insight-card insight-card--tip reveal">
-                            <div class="insight-card__badge">Quick tip</div>
-                            <h3>Name one target before you begin</h3>
-                            <p>A single sentence of intent makes the next 20 minutes cleaner.</p>
-                        </article>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <section class="home-warm-cta section-pad">
@@ -300,13 +305,13 @@
             <div class="section-container">
                 <div class="home-warm-cta__panel reveal">
                     <div class="home-warm-cta__copy">
-                        <p class="section-kicker">Next step</p>
-                        <h2>Ready for sharper <span class="text-warm-gradient">focus</span>?</h2>
-                        <p>Book a session or explore programs for individuals and teams.</p>
+                        <p class="section-kicker">Take the First Step</p>
+                        <h2>Ready to discover your <span class="text-warm-gradient">unique power</span>?</h2>
+                        <p>Explore programs or book a session to discuss what you are looking for.</p>
                     </div>
                     <div class="home-warm-cta__actions">
-                        <a href="{{ route('contact') }}" class="btn btn-primary" data-open-session-modal>Book a Session <span aria-hidden="true">↗</span></a>
-                        <a href="{{ route('programs') }}" class="btn btn-outline">View programs</a>
+                        <a href="{{ route('programs') }}" class="btn btn-primary">Explore Programs <span aria-hidden="true">↗</span></a>
+                        <a href="{{ route('contact') }}" class="btn btn-outline" data-open-session-modal>Book a Session</a>
                     </div>
                 </div>
             </div>

@@ -10,28 +10,24 @@ class HomePageTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_homepage_presents_mind_training_and_links_to_separate_pages(): void
+    public function test_homepage_presents_anita_content_and_links_to_separate_pages(): void
     {
         $response = $this->get(route('home'));
 
         $response->assertOk()
-            ->assertSee('Focus better.')
-            ->assertSee('Grow with confidence.')
-            ->assertSee('Memory')
-            ->assertSee('mind-visual-callout--focus', false)
-            ->assertSee('mind-visual-callout--memory', false)
-            ->assertSee('mind-visual-callout--growth', false)
-            ->assertSee(asset('images/mind-training-focus.jpg'), false)
-            ->assertSee(asset('images/blogs-memory-conversation.png'), false)
-            ->assertSee(asset('images/blogs-growth-reflection.webp'), false)
-            ->assertSee('Learn with a coach')
-            ->assertSee('Explore our services')
-            ->assertSee('Upcoming programs')
-            ->assertSee('From the mind training blog')
-            ->assertSee('Learner stories')
-            ->assertSee('Participant reflections will appear here soon.')
-            ->assertSee('Make space for a stronger, more focused you.')
-            ->assertSee('Talk to us')
+            ->assertSee('Discover Your')
+            ->assertSee('Unique Power')
+            ->assertSee('Mrs. Anita Anand Dhumal')
+            ->assertSee('Explore Programs')
+            ->assertSee('Book a Session')
+            ->assertSee('Learn. Practise.')
+            ->assertSee('Grow.')
+            ->assertSee('Enquire About Sessions')
+            ->assertSee('A Personal Journey.')
+            ->assertSee('Your Unique Power Can')
+            ->assertSee('Transform Your Life')
+            ->assertSee('Experiences That')
+            ->assertSee('Matter')
             ->assertSee(route('about'), false)
             ->assertSee(route('programs'), false)
             ->assertSee(route('testimonials'), false)
@@ -45,64 +41,59 @@ class HomePageTest extends TestCase
         $response = $this->get(route('about'));
 
         $response->assertOk()
-            ->assertSee('About Mind Training')
-            ->assertSee('everyday excellence.')
-            ->assertSee('Why we are here')
-            ->assertSee('A clear')
-            ->assertSee('value matrix')
-            ->assertSee('Find a mind training path that feels right for you.')
-            ->assertSee('Get in touch')
-            ->assertSee('Think clearly. Learn with confidence. Keep growing.')
+            ->assertSee('About Mrs. Anita')
+            ->assertSee('A Personal Journey.')
+            ->assertSee('A Purpose to Help Others.')
+            ->assertSee('Pabal, Maharashtra')
+            ->assertSee('Your Unique Power Can')
+            ->assertSee('Connect with Mrs. Anita to discuss your needs.')
+            ->assertSee('Book a Session')
+            ->assertSee('Understand yourself. Build better habits. Give your dreams a place in your life.')
             ->assertSee('mind-training-cta-strip', false)
             ->assertSee(route('contact'), false);
     }
 
-    public function test_testimonials_page_renders_story_themes_and_permission_led_reflections(): void
+    public function test_testimonials_page_renders_experience_themes_and_placeholders(): void
     {
         $response = $this->get(route('testimonials'));
 
         $response->assertOk()
-            ->assertSee('Participant stories')
-            ->assertSee('clarity, focus and progress.')
-            ->assertSee('Featured reflections')
-            ->assertSee('All reflections')
+            ->assertSee('Testimonials')
+            ->assertSee('Experiences That')
+            ->assertSee('Matter')
+            ->assertSee('Featured experiences')
             ->assertSee('Coming soon')
             ->assertSee(asset('images/testimonials-warm-bg.jpg'), false)
-            ->assertDontSee('src="'.asset('images/mind-training-focus.jpg').'"', false)
-            ->assertDontSee('src="'.asset('images/testimonials-child-steps.jpe').'"', false)
             ->assertSee('data-testimonials-marquee', false)
-            ->assertSee('Your next step could be the start of a new story.');
+            ->assertSee('Your next step could begin a new experience.');
     }
 
-    public function test_blogs_page_renders_featured_and_practical_articles(): void
+    public function test_blogs_page_renders_everyday_growth_content(): void
     {
         $response = $this->get(route('blogs'));
 
         $response->assertOk()
-            ->assertSee('Insights')
-            ->assertSee('Practical ideas for')
-            ->assertSee('focus, memory and learning.')
-            ->assertSee('Topics we write about')
-            ->assertSee('Ideas for clearer focus and')
-            ->assertSee('More blogs coming soon')
-            ->assertDontSee('src="'.asset('images/blogs-growth-reflection.webp').'"', false)
-            ->assertSee('Turn a little insight into a daily practice.');
+            ->assertSee('Blog')
+            ->assertSee('Simple Lessons for')
+            ->assertSee('Everyday Growth')
+            ->assertSee('Suggested Topics')
+            ->assertSee('How to Stop Putting Your Needs Last')
+            ->assertSee('Turn a simple lesson into daily growth.');
     }
 
-    public function test_contact_page_renders_contact_options_form_and_starting_paths(): void
+    public function test_contact_page_renders_enquiry_form_and_starting_paths(): void
     {
         $response = $this->get(route('contact'));
 
         $response->assertOk()
-            ->assertSee('Contact Mind Training')
-            ->assertSee('clarity, focus and excellence.')
-            ->assertSee('Ways to connect')
-            ->assertSee('Send a message')
-            ->assertSee('Send message')
+            ->assertSee('Take the')
+            ->assertSee('First Step')
+            ->assertSee('Enquiry Form')
+            ->assertSee('Send Your Enquiry')
             ->assertSee('maxlength="10"', false)
             ->assertSee('inputmode="numeric"', false)
             ->assertSee('pattern="[0-9]{10}"', false)
-            ->assertSee('Every conversation can begin differently')
+            ->assertSee('Every enquiry can begin differently')
             ->assertSee(route('programs'), false);
     }
 
@@ -111,12 +102,11 @@ class HomePageTest extends TestCase
         $response = $this->get(route('gallery'));
 
         $response->assertOk()
-            ->assertSee('Moments from')
-            ->assertSee('sessions, workshops and practice.')
+            ->assertSee('Moments of Learning and')
+            ->assertSee('Connection')
             ->assertSee(asset('images/gallery-hero.webp'), false)
             ->assertSee('gallery-hero__art', false)
-            ->assertSee('Learning, growth and')
-            ->assertSee('Gallery photos are coming soon.')
+            ->assertSee('Gallery photographs will appear here soon.')
             ->assertSee(route('programs'), false);
     }
 
@@ -138,7 +128,7 @@ class HomePageTest extends TestCase
             ->assertSee('mind-training-cta-chip--focus', false)
             ->assertSee('mind-training-cta-satellite--outer', false)
             ->assertSee('mind-training-cta-satellite--inner', false)
-            ->assertSee('Think clearly. Learn with confidence. Keep growing.');
+            ->assertSee('Understand yourself. Build better habits. Give your dreams a place in your life.');
     }
 
     public static function pageRoutes(): array
@@ -146,37 +136,37 @@ class HomePageTest extends TestCase
         return [
             'about' => [
                 'about',
-                'Training the mind for',
-                'Find a mind training path that feels right for you.',
-                'Get in touch',
+                'A Personal Journey.',
+                'Connect with Mrs. Anita to discuss your needs.',
+                'Book a Session',
                 'contact',
             ],
             'testimonials' => [
                 'testimonials',
-                'Participant Stories',
-                'Your next step could be the start of a new story.',
-                'Explore programs',
+                'Experiences That',
+                'Your next step could begin a new experience.',
+                'Explore Programs',
                 'programs',
             ],
             'blogs' => [
                 'blogs',
-                'Practical ideas for',
-                'Turn a little insight into a daily practice.',
-                'Explore programs',
+                'Simple Lessons for',
+                'Turn a simple lesson into daily growth.',
+                'Explore Programs',
                 'programs',
             ],
             'gallery' => [
                 'gallery',
-                'Moments from',
-                'Make room for a more intentional way to learn.',
-                'Explore programs',
-                'programs',
+                'Moments of Learning and',
+                'Connect after a moment of inspiration.',
+                'Send Your Enquiry',
+                'contact',
             ],
             'contact' => [
                 'contact',
-                'clarity, focus and excellence.',
-                'Let’s find a good place to begin.',
-                'Explore programs',
+                'First Step',
+                'Understand yourself. Build better habits.',
+                'Explore Programs',
                 'programs',
             ],
         ];

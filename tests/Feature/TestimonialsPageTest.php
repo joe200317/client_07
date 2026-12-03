@@ -15,8 +15,8 @@ class TestimonialsPageTest extends TestCase
         $response = $this->get(route('testimonials'));
 
         $response->assertOk()
-            ->assertSee('Participant stories')
-            ->assertSee('Real voices on')
+            ->assertSee('Testimonials')
+            ->assertSee('Experiences That')
             ->assertSee('voices-hero__art', false)
             ->assertSee(asset('images/testimonials-warm-bg.jpg'), false)
             ->assertSee('voice-card--soft', false)

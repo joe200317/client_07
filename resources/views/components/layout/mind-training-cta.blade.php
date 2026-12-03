@@ -4,7 +4,7 @@
     'description',
     'buttonText',
     'buttonUrl',
-    'highlights' => ['Clarity', 'Focus', 'Memory', 'Excellence'],
+    'highlights' => ['Confidence', 'Habits', 'Goals', 'Balance'],
 ])
 
 <section class="mind-training-cta">
@@ -31,7 +31,7 @@
                     <a href="{{ $buttonUrl }}" class="btn btn-light">
                         {{ $buttonText }} <span aria-hidden="true">→</span>
                     </a>
-                    <span class="mind-training-cta-note">Practical · Human · Habit-ready</span>
+                    <span class="mind-training-cta-note">Practical · Personal · Growth-focused</span>
                 </div>
             </div>
 
@@ -47,19 +47,19 @@
                         <path d="M40 17C47 8 61 13 60 24C70 27 71 40 63 46C67 57 57 68 46 64C43 73 35 73 40 63V17Z"/>
                         <path d="M40 20V62M25 30C32 30 35 35 35 41M55 30C48 30 45 35 45 41"/>
                     </svg>
-                    <strong>Mind Training</strong>
-                    <span>Focus · Memory · Growth</span>
+                    <strong>Unique Power</strong>
+                    <span>Confidence · Habits · Growth</span>
                 </div>
 
-                <div class="mind-training-cta-chip mind-training-cta-chip--focus"><span>01</span>Focus</div>
-                <div class="mind-training-cta-chip mind-training-cta-chip--memory"><span>02</span>Memory</div>
-                <div class="mind-training-cta-chip mind-training-cta-chip--growth"><span>03</span>Growth</div>
+                <div class="mind-training-cta-chip mind-training-cta-chip--focus"><span>01</span>Confidence</div>
+                <div class="mind-training-cta-chip mind-training-cta-chip--memory"><span>02</span>Habits</div>
+                <div class="mind-training-cta-chip mind-training-cta-chip--growth"><span>03</span>Goals</div>
             </div>
 
-            <div class="mind-training-cta-strip" aria-label="How we work">
-                <span><strong>Notice</strong> Map the pattern</span>
-                <span><strong>Practise</strong> Run the drill</span>
-                <span><strong>Perform</strong> Keep the habit</span>
+            <div class="mind-training-cta-strip" aria-label="How growth unfolds">
+                <span><strong>Learn</strong> Understand yourself</span>
+                <span><strong>Practise</strong> Build better habits</span>
+                <span><strong>Grow</strong> Take clear action</span>
             </div>
         </div>
     </div>

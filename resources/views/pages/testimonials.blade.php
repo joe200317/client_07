@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Participant Stories | Mind Training Clarity & Focus')
+@section('title', 'Testimonials | Experiences That Matter | Mrs. Anita Anand Dhumal')
 
-@section('meta_description', 'Read real Mind Training participant stories on clarity, focus, confident learning and personal excellence — shared with permission.')
+@section('meta_description', 'Read personal experiences shared by people who have learned with Mrs. Anita Anand Dhumal.')
 
-@section('meta_keywords', 'mind training testimonials, focus stories, clarity, corporate wellness feedback, participant reflections')
+@section('meta_keywords', 'testimonials, Anita Anand Dhumal, personal growth experiences, mind training stories')
 
 @push('styles')
     @vite('resources/css/pages/testimonials.css')
@@ -47,31 +47,31 @@
                 <div class="voices-hero__grid">
                     <div class="voices-hero__copy">
                         <div class="voices-hero__top">
-                            <span class="voices-hero__badge">Participant stories</span>
+                            <span class="voices-hero__badge">Testimonials</span>
                             <div class="voices-hero__chips" role="list">
-                                <span role="listitem">Clarity</span>
-                                <span role="listitem">Focus</span>
-                                <span role="listitem">Progress</span>
+                                <span role="listitem">Confidence</span>
+                                <span role="listitem">Habits</span>
+                                <span role="listitem">Growth</span>
                             </div>
                         </div>
 
                         <h1 id="voices-hero-title">
-                            Real voices on
-                            <span class="text-warm-gradient">clarity, focus and progress.</span>
+                            Experiences That
+                            <span class="text-warm-gradient">Matter</span>
                         </h1>
                         <p class="voices-hero__lead">
-                            Reflections from learners and professionals — shared in their own words, with permission.
+                            Read personal experiences shared by people who have learned with Mrs. Anita.
                         </p>
 
                         <div class="voices-hero__actions">
-                            <a href="#participant-reflections" class="btn btn-primary">Explore reflections <span aria-hidden="true">↓</span></a>
-                            <a href="{{ route('programs') }}" class="btn btn-outline">View programs</a>
+                            <a href="#participant-reflections" class="btn btn-primary">Explore experiences <span aria-hidden="true">↓</span></a>
+                            <a href="{{ route('programs') }}" class="btn btn-outline">Explore Programs</a>
                         </div>
 
                         <ul class="voices-hero__proof" aria-label="Story promises">
-                            <li><strong>Own words</strong><span>No invented quotes</span></li>
-                            <li><strong>With care</strong><span>Shared by permission</span></li>
-                            <li><strong>Real pace</strong><span>Every journey differs</span></li>
+                            <li><strong>Personal</strong><span>Real experiences</span></li>
+                            <li><strong>Approved</strong><span>Shared with care</span></li>
+                            <li><strong>Practical</strong><span>Everyday growth</span></li>
                         </ul>
                     </div>
 
@@ -87,31 +87,31 @@
                     <span class="voices-float-dot voices-float-dot--a" aria-hidden="true"></span>
                     <span class="voices-float-dot voices-float-dot--b" aria-hidden="true"></span>
                     <div>
-                        <p class="section-kicker">The shape of a journey</p>
-                        <h2>Change does not need to be loud to be <span class="text-warm-gradient">meaningful</span></h2>
+                        <p class="section-kicker">What people grow into</p>
+                        <h2>Confidence, clearer choices and a more <span class="text-warm-gradient">independent life</span></h2>
                     </div>
-                    <p>Awareness, practice and reflection — small moves that settle into everyday life.</p>
+                    <p>Stories will appear here as approved testimonials are published.</p>
                 </header>
 
                 <div class="voices-journey__grid reveal">
                     <article class="voices-step">
                         <span>01</span>
-                        <strong>Notice</strong>
-                        <p>Become aware of attention, memory or learning patterns.</p>
+                        <strong>Understand</strong>
+                        <p>Notice thoughts, strengths and what matters most.</p>
                     </article>
                     <article class="voices-step">
                         <span>02</span>
                         <strong>Practise</strong>
-                        <p>Try approachable tools with a clear purpose.</p>
+                        <p>Build better habits with practical guidance.</p>
                     </article>
                     <article class="voices-step">
                         <span>03</span>
-                        <strong>Reflect</strong>
-                        <p>Keep what helps and shape a routine around it.</p>
+                        <strong>Grow</strong>
+                        <p>Take steps towards dreams with more confidence.</p>
                     </article>
                     <aside class="voices-journey__quote">
                         <span aria-hidden="true">“</span>
-                        <p>Every small practice adds another way to meet life with intention.</p>
+                        <p>Add approved testimonials here before publishing.</p>
                     </aside>
                 </div>
             </div>
@@ -122,10 +122,10 @@
                 <header class="voices-section-head reveal">
                     <span class="voices-float-dot voices-float-dot--a" aria-hidden="true"></span>
                     <div>
-                        <p class="section-kicker">Featured reflections</p>
-                        <h2>Focus and clarity, <span class="text-warm-gradient">in their words</span></h2>
+                        <p class="section-kicker">Featured experiences</p>
+                        <h2>Shared by people who learned with <span class="text-warm-gradient">Mrs. Anita</span></h2>
                     </div>
-                    <p>Stories from learners and professionals on attention, confidence and everyday progress.</p>
+                    <p>Approved testimonials will appear here before publishing.</p>
                 </header>
 
                 <div class="voices-featured__grid">
@@ -134,14 +134,14 @@
                             $shape = $shapes[$index % count($shapes)];
                             $isPlaceholder = is_null($testimonial);
                             if ($isPlaceholder) {
-                                $name = $index === 0 ? 'Coming soon' : ($index === 1 ? 'Mind Training' : 'Community voices');
-                                $role = 'Participant reflections';
+                                $name = $index === 0 ? 'Coming soon' : ($index === 1 ? 'Mrs. Anita' : 'Approved voices');
+                                $role = 'Approved testimonials';
                                 $quote = $index === 0
-                                    ? 'Stories from learners and teams will appear here as they are shared with permission.'
+                                    ? 'Add approved testimonials here before publishing.'
                                     : ($index === 1
-                                        ? 'More reflections on focus, clarity and everyday practice are on the way.'
-                                        : 'Real voices will land here — kept in the person’s own words.');
-                                $initials = $index === 0 ? '✦' : 'MT';
+                                        ? 'Personal experiences from people who have learned with Mrs. Anita will appear here.'
+                                        : 'Real voices will land here — shared with care and permission.');
+                                $initials = $index === 0 ? '✦' : 'AA';
                                 $photoUrl = null;
                             } else {
                                 $name = $testimonial->learner_name ?: 'Learner';
@@ -152,7 +152,7 @@
                                     ->filter()
                                     ->take(2)
                                     ->map(fn ($part) => mb_strtoupper(mb_substr($part, 0, 1)))
-                                    ->implode('') ?: 'MT';
+                                    ->implode('') ?: 'AA';
                             }
                         @endphp
                         <article class="voice-card voice-card--{{ $shape }} {{ $isPlaceholder ? 'voice-card--coming' : '' }} reveal">
@@ -172,7 +172,7 @@
                             </header>
                             <p class="voice-card__quote">{{ $quote }}</p>
                             <div class="voice-card__tags">
-                                <span>{{ $isPlaceholder ? 'Upcoming' : 'Participant story' }}</span>
+                                <span>{{ $isPlaceholder ? 'Upcoming' : 'Testimonial' }}</span>
                             </div>
                         </article>
                     @endforeach
@@ -186,16 +186,16 @@
                 <header class="voices-section-head reveal">
                     <span class="voices-float-dot voices-float-dot--b" aria-hidden="true"></span>
                     <div>
-                        <p class="section-kicker">All reflections</p>
-                        <h2 id="voices-slider-title">More participant <span class="text-warm-gradient">stories</span></h2>
+                        <p class="section-kicker">All experiences</p>
+                        <h2 id="voices-slider-title">More voices of <span class="text-warm-gradient">growth</span></h2>
                     </div>
-                    <p>Browse reflections shared with permission from Mind Training participants.</p>
+                    <p>Browse approved experiences shared by people who have learned with Mrs. Anita.</p>
                 </header>
 
                 <div class="voices-marquee reveal">
                     <x-testimonials.marquee
                         :testimonials="$hasStories ? $stories : collect()"
-                        label="Participant reflections"
+                        label="Testimonials"
                         class="voices-marquee__inner"
                     />
                 </div>
@@ -203,11 +203,12 @@
         </section>
 
         <x-layout.mind-training-cta
-            eyebrow="Your next step"
-            title="Your next step could be the start of a new story."
-            description="Explore how mind training can support everyday learning, focus and personal growth."
-            button-text="Explore programs"
+            eyebrow="Take the First Step"
+            title="Your next step could begin a new experience."
+            description="Explore programs or book a session to discuss confidence, habits, goals and balance."
+            button-text="Explore Programs"
             :button-url="route('programs')"
+            :highlights="['Confidence', 'Habits', 'Goals', 'Balance']"
         />
     </main>
 
