@@ -5,9 +5,9 @@
 
 @php
     if ($placeholder || ! $testimonial) {
-        $quote = 'More participant stories coming soon.';
-        $name = 'Shared with care';
-        $role = 'New reflections will appear here with permission';
+        $quote = 'Approved testimonials will appear here before publishing.';
+        $name = 'Coming soon';
+        $role = 'Shared with care and permission';
         $photoUrl = null;
         $initials = '✦';
     } else {

@@ -337,195 +337,75 @@
     line-height: 1.4;
 }
 
-/* ========== Featured shaped cards ========== */
-.voices-featured {
-    background: #FFFFFF;
-    border-bottom: 1px solid #E7E5E4;
-}
-
-.voices-featured__grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
-    align-items: stretch;
-}
-
-.voice-card {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    min-height: 0;
-    padding: 20px 18px 18px;
-    background: #FFFFFF;
-    border: 1px solid #E7E5E4;
-    box-shadow: 0 4px 18px rgba(28, 25, 23, .05);
-    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-}
-
-.voice-card:hover {
-    transform: translateY(-3px);
-    border-color: #FDBA74;
-    box-shadow: 0 12px 28px rgba(28, 25, 23, .08);
-}
-
-.voice-card--soft {
-    border-radius: 22px;
-    background: linear-gradient(160deg, #FFFFFF 40%, #FFF7ED 100%);
-}
-
-.voice-card--pill {
-    border-radius: 32px 18px 32px 18px;
-    border-color: #FED7AA;
-}
-
-.voice-card--ticket {
-    border-radius: 14px 14px 40px 14px;
-    background: #FFFFFF;
-    clip-path: polygon(0 0, 100% 0, 100% 88%, 92% 100%, 0 100%);
-}
-
-.voice-card--coming {
-    background: linear-gradient(145deg, #FFFFFF 45%, #FFF7ED 80%, #FFEDD5 100%);
-    border-style: dashed;
-    border-color: #FED7AA;
-    box-shadow: none;
-}
-
-.voice-card__mark {
-    position: absolute;
-    top: 10px;
-    right: 16px;
-    color: rgba(234, 88, 12, .22);
-    font-family: var(--font-heading);
-    font-size: 42px;
-    line-height: 1;
-}
-
-.voice-card__head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-    padding-right: 28px;
-}
-
-.voice-card__avatar,
-.voice-card__initials {
-    width: 42px;
-    height: 42px;
-    flex: 0 0 42px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.voice-card__initials {
-    display: grid;
-    place-items: center;
-    color: #C2410C;
-    background: #FFF7ED;
-    border: 1px solid #FED7AA;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.voice-card__head strong {
-    display: block;
-    color: #1C1917;
-    font-size: 14px;
-}
-
-.voice-card__head small {
-    display: block;
-    margin-top: 2px;
-    color: #78716C;
-    font-size: 11px;
-}
-
-.voice-card__quote {
-    margin: 0;
-    color: #44403C;
-    font-size: 14px;
-    line-height: 1.6;
-    flex: 1;
-}
-
-.voice-card__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 14px;
-}
-
-.voice-card__tags span {
-    padding: 4px 9px;
-    color: #C2410C;
-    background: #FFF7ED;
-    border: 1px solid #FED7AA;
-    border-radius: 999px;
-    font-size: 10px;
-    font-weight: 700;
-}
-
-/* ========== Continuous marquee (compact) ========== */
+/* ========== Continuous marquee (full-bleed) ========== */
 .voices-slider-section {
     position: relative;
     overflow: hidden;
     background: linear-gradient(180deg, #FFF9F2 0%, #FFFFFF 100%);
 }
 
-.voices-slider-section__shell {
+.voices-slider-section__intro {
     position: relative;
     z-index: 1;
-    max-width: 920px;
+    margin-bottom: 28px;
 }
 
-.voices-marquee {
-    padding: 12px;
+.voices-marquee--fullbleed {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 100%;
+    padding: 18px 0;
     background: linear-gradient(145deg, #FFFFFF 40%, #FFF7ED 100%);
-    border: 1px solid #FED7AA;
-    border-radius: 14px;
+    border-block: 1px solid #FED7AA;
     box-shadow: 0 8px 22px rgba(194, 65, 12, .06);
+    overflow: hidden;
 }
 
-.voices-marquee .testimonials-marquee__viewport {
-    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+.voices-marquee--fullbleed .testimonials-marquee {
+    --marquee-gap: 16px;
+    --marquee-card-min: 200px;
+    --marquee-card-max: 460px;
+    --marquee-card-basis: clamp(240px, 26vw, 320px);
 }
 
-.voices-marquee .testimonials-marquee__track {
-    gap: 12px;
-    animation-duration: 38s;
+.voices-marquee--fullbleed .testimonials-marquee__viewport {
+    overflow: hidden;
+    clip-path: inset(0);
 }
 
-.voices-marquee .testimonial-marquee-card {
-    flex: 0 0 clamp(220px, 26vw, 260px);
-    width: clamp(220px, 26vw, 260px);
-    min-height: 188px;
-    padding: 16px 15px 14px;
+.voices-marquee--fullbleed .testimonials-marquee--static .testimonials-marquee__viewport {
+    padding-inline: clamp(16px, 4vw, 48px);
+    overflow: visible;
+    clip-path: none;
+}
+
+.voices-marquee--fullbleed .testimonial-marquee-card {
+    min-height: 200px;
+    padding: 18px 16px 16px;
     border-radius: 14px;
     background: #FFFFFF;
     border: 1px solid #FED7AA;
 }
 
-.voices-marquee .testimonial-marquee-card:nth-child(3n + 1) {
+.voices-marquee--fullbleed .testimonials-marquee__group > .testimonial-marquee-card:nth-child(3n + 1) {
     border-radius: 18px;
 }
 
-.voices-marquee .testimonial-marquee-card:nth-child(3n + 2) {
+.voices-marquee--fullbleed .testimonials-marquee__group > .testimonial-marquee-card:nth-child(3n + 2) {
     border-radius: 22px 12px 22px 12px;
 }
 
-.voices-marquee .testimonial-marquee-card:nth-child(3n) {
+.voices-marquee--fullbleed .testimonials-marquee__group > .testimonial-marquee-card:nth-child(3n) {
     border-radius: 12px 12px 28px 12px;
 }
 
-.voices-marquee .testimonial-marquee-card__mark {
+.voices-marquee--fullbleed .testimonial-marquee-card__mark {
     font-size: 40px;
 }
 
-.voices-marquee .testimonial-marquee-card__quote {
-    font-size: 13px;
+.voices-marquee--fullbleed .testimonial-marquee-card__quote {
+    font-size: 14px;
     line-height: 1.5;
     display: -webkit-box;
     -webkit-line-clamp: 4;
@@ -533,7 +413,7 @@
     overflow: hidden;
 }
 
-.voices-marquee .testimonial-marquee-card__footer {
+.voices-marquee--fullbleed .testimonial-marquee-card__footer {
     margin-top: auto;
     padding-top: 10px;
 }
@@ -541,7 +421,6 @@
 @media (max-width: 980px) {
     .voices-hero__grid,
     .voices-journey__grid,
-    .voices-featured__grid,
     .voices-section-head {
         grid-template-columns: 1fr;
     }
@@ -563,10 +442,6 @@
         grid-column: 1 / -1;
         border-radius: 18px;
     }
-
-    .voices-featured__grid {
-        grid-template-columns: 1fr 1fr;
-    }
 }
 
 @media (max-width: 650px) {
@@ -583,14 +458,8 @@
     }
 
     .voices-hero__proof,
-    .voices-journey__grid,
-    .voices-featured__grid {
+    .voices-journey__grid {
         grid-template-columns: 1fr;
-    }
-
-    .voice-card--ticket {
-        clip-path: none;
-        border-radius: 16px 16px 28px 16px;
     }
 }
 

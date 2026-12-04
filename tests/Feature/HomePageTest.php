@@ -61,7 +61,7 @@ class HomePageTest extends TestCase
             ->assertSee('Testimonials')
             ->assertSee('Experiences That')
             ->assertSee('Matter')
-            ->assertSee('Featured experiences')
+            ->assertSee('All experiences')
             ->assertSee('Coming soon')
             ->assertSee(asset('images/testimonials-warm-bg.jpg'), false)
             ->assertSee('data-testimonials-marquee', false)

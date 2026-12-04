@@ -16,8 +16,6 @@
     @php
         $stories = $testimonials->values();
         $hasStories = $stories->isNotEmpty();
-        $staticStories = $hasStories ? $stories->take(3) : collect([null, null, null]);
-        $shapes = ['soft', 'pill', 'ticket'];
     @endphp
 
     <main class="testimonials-page">
@@ -117,88 +115,24 @@
             </div>
         </section>
 
-        <section class="voices-featured section-pad" id="participant-reflections">
-            <div class="section-container">
-                <header class="voices-section-head reveal">
-                    <span class="voices-float-dot voices-float-dot--a" aria-hidden="true"></span>
-                    <div>
-                        <p class="section-kicker">Featured experiences</p>
-                        <h2>Shared by people who learned with <span class="text-warm-gradient">Mrs. Anita</span></h2>
-                    </div>
-                    <p>Approved testimonials will appear here before publishing.</p>
-                </header>
-
-                <div class="voices-featured__grid">
-                    @foreach ($staticStories as $index => $testimonial)
-                        @php
-                            $shape = $shapes[$index % count($shapes)];
-                            $isPlaceholder = is_null($testimonial);
-                            if ($isPlaceholder) {
-                                $name = $index === 0 ? 'Coming soon' : ($index === 1 ? 'Mrs. Anita' : 'Approved voices');
-                                $role = 'Approved testimonials';
-                                $quote = $index === 0
-                                    ? 'Add approved testimonials here before publishing.'
-                                    : ($index === 1
-                                        ? 'Personal experiences from people who have learned with Mrs. Anita will appear here.'
-                                        : 'Real voices will land here — shared with care and permission.');
-                                $initials = $index === 0 ? '✦' : 'AA';
-                                $photoUrl = null;
-                            } else {
-                                $name = $testimonial->learner_name ?: 'Learner';
-                                $role = $testimonial->program_or_role;
-                                $quote = $testimonial->quote;
-                                $photoUrl = $testimonial->photo_url;
-                                $initials = collect(preg_split('/\s+/', trim($name)))
-                                    ->filter()
-                                    ->take(2)
-                                    ->map(fn ($part) => mb_strtoupper(mb_substr($part, 0, 1)))
-                                    ->implode('') ?: 'AA';
-                            }
-                        @endphp
-                        <article class="voice-card voice-card--{{ $shape }} {{ $isPlaceholder ? 'voice-card--coming' : '' }} reveal">
-                            <span class="voice-card__mark" aria-hidden="true">“</span>
-                            <header class="voice-card__head">
-                                @if ($photoUrl)
-                                    <img src="{{ $photoUrl }}" alt="" class="voice-card__avatar" width="44" height="44" loading="lazy">
-                                @else
-                                    <span class="voice-card__initials" aria-hidden="true">{{ $initials }}</span>
-                                @endif
-                                <div>
-                                    <strong>{{ $name }}</strong>
-                                    @if ($role)
-                                        <small>{{ $role }}</small>
-                                    @endif
-                                </div>
-                            </header>
-                            <p class="voice-card__quote">{{ $quote }}</p>
-                            <div class="voice-card__tags">
-                                <span>{{ $isPlaceholder ? 'Upcoming' : 'Testimonial' }}</span>
-                            </div>
-                        </article>
-                    @endforeach
-                </div>
-            </div>
-        </section>
-
-        <section class="voices-slider-section section-pad" aria-labelledby="voices-slider-title">
+        <section class="voices-slider-section section-pad" id="participant-reflections" aria-labelledby="voices-slider-title">
             <x-home.leaf class="voices-leaf voices-leaf--slider float-slow" />
-            <div class="section-container voices-slider-section__shell">
+            <div class="section-container voices-slider-section__intro">
                 <header class="voices-section-head reveal">
                     <span class="voices-float-dot voices-float-dot--b" aria-hidden="true"></span>
                     <div>
                         <p class="section-kicker">All experiences</p>
-                        <h2 id="voices-slider-title">More voices of <span class="text-warm-gradient">growth</span></h2>
+                        <h2 id="voices-slider-title">Voices of <span class="text-warm-gradient">growth</span></h2>
                     </div>
                     <p>Browse approved experiences shared by people who have learned with Mrs. Anita.</p>
                 </header>
+            </div>
 
-                <div class="voices-marquee reveal">
-                    <x-testimonials.marquee
-                        :testimonials="$hasStories ? $stories : collect()"
-                        label="Testimonials"
-                        class="voices-marquee__inner"
-                    />
-                </div>
+            <div class="voices-marquee voices-marquee--fullbleed reveal">
+                <x-testimonials.marquee
+                    :testimonials="$hasStories ? $stories : collect()"
+                    label="Testimonials"
+                />
             </div>
         </section>
 

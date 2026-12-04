@@ -90,7 +90,7 @@ class ContactAndBookingIntegrationTest extends TestCase
             ->assertSee('Looking for a morning slot.');
     }
 
-    public function test_programs_page_shows_coming_soon_when_under_six_items(): void
+    public function test_programs_page_hides_coming_soon_when_programs_exist(): void
     {
         Program::create([
             'category' => 'Mind Trainer',
@@ -105,6 +105,14 @@ class ContactAndBookingIntegrationTest extends TestCase
         $this->get(route('programs'))
             ->assertOk()
             ->assertSee('Only Program')
-            ->assertSee('Enquire About Sessions');
+            ->assertDontSee('program-offer-card--coming', false);
+    }
+
+    public function test_programs_page_shows_coming_soon_when_empty(): void
+    {
+        $this->get(route('programs'))
+            ->assertOk()
+            ->assertSee('Enquire About Sessions')
+            ->assertSee('program-offer-card--coming', false);
     }
 }

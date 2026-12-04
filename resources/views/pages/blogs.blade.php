@@ -23,7 +23,7 @@
             ['Clarity', 'Making thoughtful decisions every day.'],
         ];
         $displayPosts = $posts->values();
-        $showComingSoon = $displayPosts->count() <= 3;
+        $showComingSoon = $displayPosts->isEmpty();
     @endphp
 
     <main class="blogs-page">

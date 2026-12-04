@@ -213,11 +213,11 @@
                         />
                     @endforeach
 
-                    @if ($programs->count() < 6)
+                    @if ($programs->isEmpty())
                         <article class="program-offer-card program-offer-card--coming program-offer-card--rich reveal">
                             <div class="program-offer-media">
                                 <div class="program-offer-media__fallback" aria-hidden="true"><span>✦</span></div>
-                                <span class="program-offer-index">{{ str_pad((string) ($programs->count() + 1), 2, '0', STR_PAD_LEFT) }}</span>
+                                <span class="program-offer-index">01</span>
                             </div>
                             <div class="program-offer-body">
                                 <div class="program-offer-badges"><span>Enquiry</span></div>

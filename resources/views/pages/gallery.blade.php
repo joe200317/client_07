@@ -114,19 +114,6 @@
                             </div>
                         </article>
                     @endforeach
-
-                    @if ($photos->count() > 0 && $photos->count() < 6)
-                        <article class="gallery-frame gallery-frame--coming reveal">
-                            <div class="gallery-frame__media gallery-frame__media--coming" aria-hidden="true">
-                                <span>✦</span>
-                                <div class="gallery-frame__caption gallery-frame__caption--static">
-                                    <span>Upcoming</span>
-                                    <h2>More photographs coming soon</h2>
-                                    <p>Add approved photographs with short captions.</p>
-                                </div>
-                            </div>
-                        </article>
-                    @endif
                 </div>
             </div>
         </section>

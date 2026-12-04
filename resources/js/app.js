@@ -23,24 +23,129 @@ document.addEventListener('DOMContentLoaded', () => {
     initFormSubmitGuards();
     window.unlockFormSubmission = unlockFormSubmission;
 
-    document.querySelectorAll('[data-testimonials-marquee]').forEach((root) => {
+    const initTestimonialsMarquee = (root) => {
+        const viewport = root.querySelector('[data-marquee-viewport]');
+        const track = root.querySelector('[data-marquee-track]');
+        const groups = () => Array.from(track.querySelectorAll('[data-marquee-group]'));
+
+        if (! viewport || ! track || groups().length < 2) {
+            return;
+        }
+
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReducedMotion) {
+            return;
+        }
+
+        const mode = root.dataset.marqueeMode || 'flow';
+        const speed = 42; // px per second
+        let offset = 0;
+        let shift = 0;
+        let frameId = 0;
+        let lastTs = 0;
+        let paused = false;
         let resumeTimer = null;
+
+        const gap = () => {
+            const styles = window.getComputedStyle(track);
+            return Number.parseFloat(styles.columnGap || styles.gap) || 0;
+        };
+
+        const syncFillWidths = () => {
+            if (mode !== 'fill') {
+                groups().forEach((group) => {
+                    group.style.width = '';
+                });
+                return;
+            }
+
+            const width = `${viewport.clientWidth}px`;
+            groups().forEach((group) => {
+                group.style.width = width;
+            });
+        };
+
+        const measureShift = () => {
+            syncFillWidths();
+            const [first, second] = groups();
+            if (! first || ! second) {
+                shift = 0;
+                return;
+            }
+
+            // Exact distance from start of group 1 to start of group 2 (includes track gap).
+            shift = Math.round(second.offsetLeft - first.offsetLeft);
+            if (shift <= 0) {
+                shift = Math.round(first.getBoundingClientRect().width + gap());
+            }
+        };
+
+        const applyTransform = () => {
+            track.style.transform = `translate3d(${-offset}px, 0, 0)`;
+        };
+
+        const tick = (ts) => {
+            if (! lastTs) {
+                lastTs = ts;
+            }
+
+            const delta = Math.min((ts - lastTs) / 1000, 0.05);
+            lastTs = ts;
+
+            if (! paused && shift > 0) {
+                offset += speed * delta;
+                // Seamless wrap: clone sits at the right edge, so no pop — cards exit left
+                // while the matching cards enter from the right in the same motion.
+                if (offset >= shift) {
+                    offset -= shift;
+                }
+                applyTransform();
+            }
+
+            frameId = window.requestAnimationFrame(tick);
+        };
+
         const pause = () => {
+            paused = true;
             root.classList.add('is-paused');
             if (resumeTimer) {
                 window.clearTimeout(resumeTimer);
                 resumeTimer = null;
             }
         };
+
         const resume = () => {
+            paused = false;
             root.classList.remove('is-paused');
+            lastTs = 0;
         };
+
         const resumeSoon = () => {
             if (resumeTimer) {
                 window.clearTimeout(resumeTimer);
             }
             resumeTimer = window.setTimeout(resume, 1200);
         };
+
+        const refresh = () => {
+            const previousShift = shift;
+            measureShift();
+            if (previousShift > 0 && shift > 0) {
+                offset = offset % shift;
+            } else {
+                offset = 0;
+            }
+            applyTransform();
+        };
+
+        refresh();
+        frameId = window.requestAnimationFrame(tick);
+
+        let resizeTimer = null;
+        window.addEventListener('resize', () => {
+            window.clearTimeout(resizeTimer);
+            resizeTimer = window.setTimeout(refresh, 120);
+        });
 
         root.addEventListener('mouseenter', pause);
         root.addEventListener('mouseleave', resume);
@@ -57,7 +162,13 @@ document.addEventListener('DOMContentLoaded', () => {
             pause();
             resumeSoon();
         });
-    });
+
+        window.addEventListener('beforeunload', () => {
+            window.cancelAnimationFrame(frameId);
+        }, { once: true });
+    };
+
+    document.querySelectorAll('[data-testimonials-marquee][data-testimonials-marquee-animate]').forEach(initTestimonialsMarquee);
 
     document.querySelectorAll('[data-hero-slider]').forEach((root) => {
         const slides = Array.from(root.querySelectorAll('[data-hero-slide]'));
